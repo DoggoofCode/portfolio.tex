@@ -81,6 +81,14 @@
         display: flex;
         flex-direction: column;
         gap: 2rem;
+        align-self: start;
+      }
+
+      @media (min-height: 860px) {
+        aside {
+          position: sticky;
+          top: 2rem;
+        }
       }
 
       figure {
@@ -195,6 +203,7 @@
         }
 
         aside {
+          position: static;
           max-width: 320px;
           width: 100%;
           margin: 0 auto;
